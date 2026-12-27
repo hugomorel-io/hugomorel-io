@@ -4,7 +4,7 @@
 
 Developer in Hong Kong working on trading systems.
 
-Previously a front-office developer on a crypto market-making desk at Auros.
+Previously a front-office developer on the crypto market-making desk at Auros.
 
 **Education:** Computer Engineering, University of Hong Kong · Economics & Finance, University of Manchester
 
